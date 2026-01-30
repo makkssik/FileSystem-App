@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <ItemGroup>
+      <ProjectReference Include="..\Lab4.Core\Lab4.Core.csproj" />
+    </ItemGroup>
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <RootNamespace>Itmo.ObjectOrientedProgramming.Lab4.Presentation</RootNamespace>
+    </PropertyGroup>
+
+</Project>
